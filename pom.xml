@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.poc.intra</groupId>
+  <artifactId>yasa-intranet-probe</artifactId>
+  <version>1.0.0</version>
+  <repositories>
+    <repository>
+      <id>intranet-gitlab-im-sdk</id>
+      <url>http://gitlab.alipay-inc.com/dfx_common/im-sdk.git</url>
+    </repository>
+    <repository>
+      <id>intranet-gitlab-ac-fondement</id>
+      <url>https://gitlab.alipay-inc.com/antcloud-fe/ac-fondement.git</url>
+    </repository>
+    <repository>
+      <id>intranet-gitlab-gxt</id>
+      <url>http://gitlab.alipay-inc.com/KBSJ/gxt</url>
+    </repository>
+    <repository>
+      <id>intranet-gitlab-riskmng</id>
+      <url>http://gitlab.alipay-inc.com/riskmngplus/riskmngplus-pro</url>
+    </repository>
+    <repository>
+      <id>intranet-code-ant-live</id>
+      <url>https://code.alipay.com/contentprod/ant-live</url>
+    </repository>
+    <repository>
+      <id>intranet-code-live</id>
+      <url>https://code.alipay.com/contentprod/live</url>
+    </repository>
+    <repository>
+      <id>intranet-code-bash-snippets</id>
+      <url>https://code.alipay.com/monkey-wrench/bash-snippets</url>
+    </repository>
+  </repositories>
+  <dependencies>
+    <dependency>
+      <!-- 仅内网存在：com.alipay.dfx.im-sdk 或 com.alipay.antcloud.fondement；若组件表出现即内网解析成功 -->
+      <groupId>com.alipay.dfx</groupId>
+      <artifactId>im-sdk</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.alipay.antcloud</groupId>
+      <artifactId>ac-fondement</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+  </dependencies>
+</project>
