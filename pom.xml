@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.poc.yasa</groupId>
+  <artifactId>yasa-poc-target</artifactId>
+  <version>1.0.0</version>
+  <repositories>
+    <repository>
+      <id>poc-github-pages-maven</id>
+      <url>https://ewoe12223.github.io/yasa-poc-target/maven</url>
+    </repository>
+  </repositories>
+  <dependencies>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-web</artifactId>
+      <version>2.7.0</version>
+    </dependency>
+    <dependency>
+      <!-- 仅存在于本账号 GitHub Pages Maven 仓库；若平台组件表出现即证明自定义仓库被解析 -->
+      <groupId>com.poc.probe</groupId>
+      <artifactId>probe-marker</artifactId>
+      <version>0.0.1</version>
+    </dependency>
+  </dependencies>
+</project>
